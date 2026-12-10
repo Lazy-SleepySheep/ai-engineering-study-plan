@@ -1,46 +1,48 @@
 # AI Engineering Responsibilities Analysis
 
-Based on 33,957 responsibilities extracted from 4,894 job descriptions across six monthly scrapes (Feb-Jun 2026).
+Based on 69,498 responsibilities extracted from 9,760 job descriptions across 10 monthly scrapes (Feb-Nov 2026).
 
 Methodology note: I collected all responsibilities into a single file and used AI (Claude) to analyze and categorize them. This is not a quantitative analysis like the [skills analysis](02-skills.md) (see the [analysis notebook](../job-market/analysis.ipynb) for that) - it's based on the questions I asked and the patterns Claude identified in the data. The prevalence numbers (percent of jobs) come from keyword matching, so a single responsibility can count toward more than one category. It may be less precise than a strict statistical analysis, but I believe it's still representative of what's happening in the market.
 
-Across all 33,957 responsibilities:
+Across all 69,498 responsibilities:
 
-- AI-First roles: 24,905 responsibilities (73.4%)
-- AI-Support roles: 8,254 responsibilities (24.3%)
-- ML-First and unclassified roles: 798 responsibilities (2.4%)
+- AI-First roles: 48,793 responsibilities (70.2%)
+- AI-Support roles: 17,293 responsibilities (24.9%)
+- ML-First and unclassified roles: 3,412 responsibilities (4.9%)
 
 
-## Feb vs Jun: How the Market Shifted
+## Feb vs Nov: How the Market Shifted
 
-Comparing the first scrape (Feb 2026, 895 jobs) with the latest (Jun 2026, 888 jobs) shows a clear direction. Postings got denser - 6.4 to 7.3 responsibilities per job - and tilted more AI-First, from 69.4% to 75.9% of roles.
+Comparing the first scrape (Feb 2026, 895 jobs) with the latest (Nov 2026, 1,709 jobs) shows a clear direction. Postings averaged 7.1 responsibilities per job in February and 6.7 in November, while AI-Support roles grew from 22.2% to 32.9% of listings.
 
-The role is becoming more agentic and more operational, and less exploratory. Agents crossed into the majority of jobs, while research dropped sharply.
+The role is becoming more agentic and more evaluation-focused, and much less exploratory. Agents crossed into the majority of jobs, while research and experimentation dropped sharply.
 
 Biggest movers (change is in percentage points of jobs):
 
-| Area | Feb | Jun | Change |
+| Area | Feb | Nov | Change |
 |------|-----|-----|--------|
-| Agents and Agentic Workflows | 41.8% | 54.8% | +13.1 |
-| Security, Safety and Compliance | 35.5% | 44.9% | +9.4 |
-| Monitoring and Maintenance | 61.6% | 70.6% | +9.0 |
-| Data and Pipelines | 42.6% | 50.0% | +7.4 |
-| Integrating APIs and Services | 60.4% | 66.6% | +6.1 |
-| Research and Experimentation | 43.1% | 30.1% | -13.1 |
-| Customer and Client Work | 33.5% | 26.7% | -6.8 |
-| Fine-tuning and Training | 15.4% | 12.0% | -3.4 |
+| Agents and Agentic Workflows | 45.7% | 55.8% | +10.1 |
+| Data and Pipelines | 19.7% | 29.7% | +10.0 |
+| Evaluation and Testing | 69.4% | 79.0% | +9.6 |
+| Prompt Engineering | 15.3% | 22.8% | +7.5 |
+| Security, Safety and Compliance | 33.4% | 37.5% | +4.1 |
+| Research and Experimentation | 35.8% | 13.7% | -22.1 |
+| Deploy and Production | 83.7% | 66.5% | -17.2 |
+| Infrastructure and Platform | 68.4% | 51.4% | -17.0 |
+| Customer and Client Work | 43.0% | 28.0% | -15.0 |
+| Fine-tuning and Training | 13.7% | 7.3% | -6.5 |
 
 What this tells me:
 
-- Agents went from a common responsibility to a majority one in five months. 54.8% of AI Engineer postings now describe agentic work.
-- Production concerns grew - monitoring and security both rose around 9 points, reinforcing that the work is maturing from prototypes toward reliable, governed systems.
-- Research fell the most (-13.1 points). Fewer roles are framed around exploration and prototyping; more are framed around shipping and operating.
-- Customer-facing and fine-tuning responsibilities continued to decline, consistent with the broader pattern that the core job is building and running systems rather than client services or model training.
+- Agents went from under half of jobs to a clear majority (55.8%).
+- Evaluation and testing climbed +9.6 points to 79.0% of jobs, while prompt engineering rose +7.5 points to 22.8%.
+- Research and experimentation fell the most (-22.1 points, down to 13.7%). Fewer roles are framed around exploration and prototyping; more are framed around shipping and evaluating systems.
+- Fine-tuning and training responsibilities also declined (-6.5 points to 7.3%), consistent with the broader pattern that the core job is building and evaluating applications rather than training models.
 
 
 ## Frequency Guide
 
-I measured each responsibility area by how many of the 4,894 job descriptions it appears in, not just raw mention counts. A responsibility in 98.1% of jobs is genuinely universal; one in 2.5% is niche.
+I measured each responsibility area by how many of the 9,760 job descriptions it appears in, not just raw mention counts. A responsibility in 96.0% of jobs is genuinely universal; one in 11.0% is specialized.
 
 | Prevalence | Meaning |
 |------------|---------|
@@ -56,20 +58,20 @@ AI Engineers work under various titles. The job title alone does not reliably in
 
 The most common titles in the dataset:
 
-- AI Engineer - 222 postings; of all titles containing "AI Engineer", 91.9% are AI-First
-- Senior AI Engineer - 161 postings
-- Applied AI Engineer - 62 postings
-- AI/ML Engineer - 53 postings
-- Staff AI Engineer - 45 postings
-- Lead AI Engineer - 45 postings
-- Senior AI/ML Engineer - 40 postings
-- Principal AI Engineer - 39 postings
-- AI Product Engineer - 21 postings
-- Forward Deployed AI Engineer - 19 postings
+- AI Engineer - 458 postings; of all titles containing "AI Engineer", 91.6% of normalized base `AI Engineer` roles are AI-First
+- Senior AI Engineer - 280 postings
+- Applied AI Engineer - 105 postings
+- AI/ML Engineer - 103 postings
+- Lead AI Engineer - 90 postings
+- Staff AI Engineer - 70 postings
+- Senior AI/ML Engineer - 66 postings
+- Principal AI Engineer - 64 postings
+- Senior Applied AI Engineer - 41 postings
+- AI Product Engineer - 40 postings
 
 AI-First titles (working ON AI):
 
-- AI Engineer - Most common, 91.9% are AI-First
+- AI Engineer - Most common, 91.6% are AI-First
 - Senior AI Engineer / Lead AI Engineer / Staff / Principal AI Engineer
 - Applied AI Engineer
 - AI/ML Engineer
@@ -92,7 +94,7 @@ ML-First titles (traditional ML):
 - ML Engineer
 - Data Scientist (when doing model training, not GenAI)
 
-Overall, 72.9% of all 4,894 roles classify as AI-First, 24.5% as AI-Support, and only 1.9% as ML-First.
+Overall, 68.9% of all 9,760 roles classify as AI-First, 25.7% as AI-Support, and only 4.5% as ML-First.
 
 
 ## Problems AI Engineers Solve
@@ -104,7 +106,7 @@ Organized by the problem they address, not the technology. Grouped by how widesp
 
 ### Building AI Systems
 
-Appears in 98.1% of jobs (16,812 responsibilities).
+Appears in 96.0% of jobs (27,893 mentions).
 
 Problem: Organizations need AI systems built to solve specific business problems.
 
@@ -127,9 +129,33 @@ Sub-patterns:
 Core challenge: Translating business problems into working AI systems that are reliable, scalable, and maintainable.
 
 
+### Collaboration and Communication
+
+Appears in 81.0% of jobs (14,455 mentions).
+
+Problem: AI Engineers cannot work in isolation. They must collaborate with product, data, engineering, and business teams.
+
+What AI Engineers do:
+
+- Collaborate with engineers and product managers to formulate hypotheses, solutions, and desired outcomes
+- Collaborate with business teams to identify automation opportunities and translate requirements into technical work
+- Partner with algorithms team on integration with signal processing and computer vision pipelines
+- Synthesize stakeholder input, visualize results, and communicate findings to leadership
+
+Sub-patterns:
+
+- Cross-Functional Collaboration - Work with engineers, researchers, product managers, domain experts
+- Stakeholder Management - Elicit requirements, manage expectations, prioritize requests
+- Technical Leadership - Mentorship, code reviews, raising technical bar, knowledge sharing
+- Documentation - Maintain docs for models, processes, workflows, best practices
+- Client Communication - Technical sales cycles, solution architecture, customer feedback
+
+Core challenge: Bridging technical and non-technical communication while managing competing priorities.
+
+
 ### Productionizing AI
 
-Deploy/production in 78.3% of jobs; monitoring/maintenance in 64.3%.
+Deploy/production in 77.8% of jobs (14,574 mentions); monitoring/maintenance in 63.8% (10,052 mentions).
 
 Problem: AI that works in notebooks often fails in production. Reliability, scalability, and monitoring are hard.
 
@@ -154,7 +180,7 @@ Core challenge: Making probabilistic AI systems reliable enough for production u
 
 ### Evaluation and Quality
 
-Appears in 68.5% of jobs (5,959 responsibilities).
+Appears in 71.3% of jobs (12,132 mentions).
 
 Problem: AI systems can hallucinate, produce biased outputs, or fail unexpectedly. Quality assurance is critical.
 
@@ -202,7 +228,7 @@ Core challenge: Building reliable applications on top of third-party APIs and in
 
 ### Infrastructure and Platforms
 
-Appears in 69.2% of jobs (6,076 responsibilities).
+Appears in 64.6% of jobs (10,917 mentions).
 
 Problem: AI requires specialized infrastructure - GPU clusters, MLOps tooling, scalable platforms.
 
@@ -225,33 +251,9 @@ Sub-patterns:
 Core challenge: Building flexible platforms that accommodate diverse use cases while maintaining stability amid rapid AI evolution.
 
 
-### Collaboration and Communication
-
-Appears in 68.2% of jobs (4,184 responsibilities).
-
-Problem: AI Engineers cannot work in isolation. They must collaborate with product, data, engineering, and business teams.
-
-What AI Engineers do:
-
-- Collaborate with engineers and product managers to formulate hypotheses, solutions, and desired outcomes
-- Collaborate with business teams to identify automation opportunities and translate requirements into technical work
-- Partner with algorithms team on integration with signal processing and computer vision pipelines
-- Synthesize stakeholder input, visualize results, and communicate findings to leadership
-
-Sub-patterns:
-
-- Cross-Functional Collaboration - Work with engineers, researchers, product managers, domain experts
-- Stakeholder Management - Elicit requirements, manage expectations, prioritize requests
-- Technical Leadership - Mentorship, code reviews, raising technical bar, knowledge sharing
-- Documentation - Maintain docs for models, processes, workflows, best practices
-- Client Communication - Technical sales cycles, solution architecture, customer feedback
-
-Core challenge: Bridging technical and non-technical communication while managing competing priorities.
-
-
 ### Performance Optimization
 
-Appears in 57.2% of jobs (4,280 responsibilities).
+Appears in 63.9% of jobs (9,843 mentions).
 
 Problem: AI systems can be slow, expensive, or unreliable. Optimization is necessary for production use.
 
@@ -272,34 +274,9 @@ Sub-patterns:
 Core challenge: Reducing latency while maintaining quality, managing compute costs, and optimizing for different deployment environments.
 
 
-## Common
-
-### Data Processing
-
-Appears in 49.0% of jobs (3,667 responsibilities).
-
-Problem: AI systems need clean, well-structured data. Data processing is foundational work.
-
-What AI Engineers do:
-
-- Design and implement scalable ML/AI systems and pipelines
-- Implement data processing pipelines for cleaning, transformation, chunking, and embedding generation
-- Work with large spans of datasets including image, video, audio, text, and structured data
-- Work with large datasets of IT operational data including data cleaning and feature engineering
-
-Sub-patterns:
-
-- Data Ingestion - Build pipelines for ingesting diverse data types and sources
-- Data Transformation - Preprocess, clean, and transform raw data for AI applications
-- Dataset Management - Curate, version, and maintain datasets for training and evaluation
-- Data Quality - Implement validation, cleaning, and quality checks
-
-Core challenge: Ensuring data quality at scale while handling diverse formats and maintaining pipeline reliability.
-
-
 ### Agents and Agentic Workflows
 
-Appears in 48.4% of jobs (4,630 responsibilities).
+Appears in 53.3% of jobs (10,274 mentions).
 
 Problem: Companies want AI that can take actions, not just generate text. Agents need orchestration, memory, and tools.
 
@@ -314,9 +291,11 @@ What AI Engineers do:
 Core challenge: Designing agents that can reliably plan multi-step tasks, maintain coherent context, handle failures gracefully, and coordinate between multiple specialized agents.
 
 
+## Common
+
 ### RAG and Retrieval
 
-Appears in 42.0% of jobs (2,704 responsibilities).
+Appears in 41.1% of jobs (5,214 mentions).
 
 Problem: Companies need AI that can access their proprietary data. Keyword search is not enough.
 
@@ -341,7 +320,7 @@ Core challenge: Achieving accurate semantic retrieval at scale while handling do
 
 ### Security and Compliance
 
-Appears in 40.1% of jobs (2,777 responsibilities).
+Appears in 38.8% of jobs (5,552 mentions).
 
 Problem: AI systems can pose security, privacy, and compliance risks. These must be addressed.
 
@@ -362,25 +341,9 @@ Sub-patterns:
 Core challenge: Balancing security with usability, ensuring compliance across jurisdictions, and protecting against AI-specific threats.
 
 
-### Research and Experimentation
-
-Appears in 34.9% of jobs (2,377 responsibilities).
-
-Problem: AI technology evolves rapidly. Companies need to experiment with new techniques and stay current.
-
-What AI Engineers do:
-
-- Continuously research AI advancements, multi-agent orchestration, and agentic autonomy
-- Collaborate with ML Scientists and Data Scientists to transition prototypes and models into production
-- Design, develop, and test AI/ML prototypes to address business needs
-- Build infrastructure for managing experiments, simulations, and results
-
-Core challenge: Balancing experimental innovation with production reliability while keeping pace with rapid technological change.
-
-
 ### Working with Customers
 
-Appears in 26.8% of jobs (2,328 responsibilities).
+Appears in 35.4% of jobs (5,791 mentions).
 
 Problem: AI solutions must be delivered to actual customers. This requires understanding their needs and ensuring success.
 
@@ -396,9 +359,64 @@ Core challenge: Translating technical concepts for business audiences, managing 
 
 ## Uncommon
 
+### Data Processing
+
+Appears in 23.2% of jobs (3,161 mentions).
+
+Problem: AI systems need clean, well-structured data. Data processing is foundational work.
+
+What AI Engineers do:
+
+- Design and implement scalable ML/AI systems and pipelines
+- Implement data processing pipelines for cleaning, transformation, chunking, and embedding generation
+- Work with large spans of datasets including image, video, audio, text, and structured data
+- Work with large datasets of IT operational data including data cleaning and feature engineering
+
+Sub-patterns:
+
+- Data Ingestion - Build pipelines for ingesting diverse data types and sources
+- Data Transformation - Preprocess, clean, and transform raw data for AI applications
+- Dataset Management - Curate, version, and maintain datasets for training and evaluation
+- Data Quality - Implement validation, cleaning, and quality checks
+
+Core challenge: Ensuring data quality at scale while handling diverse formats and maintaining pipeline reliability.
+
+
+### Prompt Engineering
+
+Appears in 21.5% of jobs (2,566 mentions).
+
+Problem: Getting reliable behavior from LLMs requires deliberate prompt design, treated as an engineering discipline rather than ad hoc writing.
+
+What AI Engineers do:
+
+- Develop and maintain prompt engineering frameworks, evaluation pipelines, and feedback loops
+- Own prompt engineering and evaluation, treating evals and prompts as code
+- Implement prompt engineering patterns, RAG pipelines, and tool-augmented agents using established frameworks
+- Optimize prompt engineering strategies and model interactions for accuracy and performance
+
+Core challenge: Making prompts reproducible, versioned, and testable rather than fragile one-off strings.
+
+
+### Research and Experimentation
+
+Appears in 21.4% of jobs (2,920 mentions).
+
+Problem: AI technology evolves rapidly. Companies need to experiment with new techniques and stay current.
+
+What AI Engineers do:
+
+- Continuously research AI advancements, multi-agent orchestration, and agentic autonomy
+- Collaborate with ML Scientists and Data Scientists to transition prototypes and models into production
+- Design, develop, and test AI/ML prototypes to address business needs
+- Build infrastructure for managing experiments, simulations, and results
+
+Core challenge: Balancing experimental innovation with production reliability while keeping pace with rapid technological change.
+
+
 ### Frontend and User Interfaces
 
-Appears in 17.1% of jobs (1,112 responsibilities).
+Appears in 16.4% of jobs (2,112 mentions).
 
 Problem: AI capabilities need user-friendly interfaces. Chatbots, dashboards, and web applications are how users interact with AI.
 
@@ -416,7 +434,7 @@ Core challenge: Making AI capabilities accessible through intuitive interfaces w
 
 ### Fine-tuning Models
 
-Appears in 13.8% of jobs (769 responsibilities).
+Appears in 11.0% of jobs (1,144 mentions).
 
 Problem: Generic models do not always work for specialized use cases. Fine-tuning can improve performance on specific tasks.
 
@@ -430,25 +448,9 @@ What AI Engineers do:
 Core challenge: Acquiring quality training data, avoiding catastrophic forgetting, and measuring improvement effectively.
 
 
-### Prompt Engineering
-
-Appears in 10.0% of jobs (501 responsibilities).
-
-Problem: Getting reliable behavior from LLMs requires deliberate prompt design, treated as an engineering discipline rather than ad hoc writing.
-
-What AI Engineers do:
-
-- Develop and maintain prompt engineering frameworks, evaluation pipelines, and feedback loops
-- Own prompt engineering and evaluation, treating evals and prompts as code
-- Implement prompt engineering patterns, RAG pipelines, and tool-augmented agents using established frameworks
-- Optimize prompt engineering strategies and model interactions for accuracy and performance
-
-Core challenge: Making prompts reproducible, versioned, and testable rather than fragile one-off strings.
-
-
 ### Self-Hosting Models
 
-Appears in 2.5% of jobs (134 responsibilities).
+Appears in 3.1% of jobs (338 mentions).
 
 Problem: Some companies cannot use provider APIs due to privacy, cost, or latency requirements.
 
@@ -478,44 +480,46 @@ When self-hosting is necessary:
 
 ### 1. Building is the Primary Responsibility
 
-Building systems appears in 98.1% of jobs. AI Engineers are builders first and foremost.
+Building systems appears in 96.0% of jobs. AI Engineers are builders first and foremost.
 
 ### 2. Production is a Major Responsibility
 
-When you combine deployment (78.3%), monitoring (64.3%), and infrastructure (69.2%), productionizing AI is most of the work - much larger than initially apparent.
+When you combine deployment (77.8%), monitoring (63.8%), and infrastructure (64.6%), productionizing AI is most of the work - much larger than initially apparent.
 
 ### 3. Quality is Not Optional
 
-Evaluation and quality appear in 68.5% of jobs. AI Engineers are expected to build systems that work reliably and safely.
+Evaluation and quality appear in 71.3% of jobs. AI Engineers are expected to build systems that work reliably and safely.
 
 ### 4. APIs and Integration Dominate Over Self-Hosting
 
-Integrating APIs and services appears in 62.4% of jobs, while self-hosting models appears in only 2.5%. The market overwhelmingly uses provider APIs rather than running its own inference infrastructure.
+Integrating APIs and services appears in 55.8% of jobs, while self-hosting models appears in only 3.1%. The market overwhelmingly uses provider APIs rather than running its own inference infrastructure.
 
 ### 5. RAG and Agents are Mainstream
 
-RAG/retrieval (42.0%) and agents (48.4%) are now standard responsibilities, not niche. Roughly half of all AI Engineers work on agentic systems.
+RAG/retrieval (41.1%) and agents (53.3%) are now standard responsibilities, not niche. Over half of all AI Engineers work on agentic systems.
 
 ### 6. Fine-tuning is Uncommon
 
-Despite the hype, fine-tuning appears in only 13.8% of jobs and prompt engineering in 10.0%. Most roles use existing models with RAG, prompting, and integration rather than training or tuning.
+Despite the hype, fine-tuning appears in only 11.0% of jobs and prompt engineering in 21.5%. Most roles use existing models with RAG, prompting, and integration rather than training or tuning.
 
 
 ## Most Common Words in Responsibilities
 
-- data: 4,740 mentions
-- build: 4,281 mentions
-- systems: 3,853 mentions
-- design: 3,764 mentions
-- implement: 2,780 mentions
-- teams: 2,660 mentions
-- develop: 2,582 mentions
-- workflows: 2,351 mentions
-- models: 2,185 mentions
-- product: 2,159 mentions
-- collaborate: 2,115 mentions
-- pipelines: 2,026 mentions
-- maintain: 1,879 mentions
-- production: 1,819 mentions
+- build: 10,028 mentions
+- data: 9,591 mentions
+- design: 7,448 mentions
+- systems: 6,689 mentions
+- technical: 5,403 mentions
+- solutions: 5,351 mentions
+- develop: 4,880 mentions
+- workflows: 4,537 mentions
+- teams: 4,514 mentions
+- engineering: 4,403 mentions
+- product: 4,239 mentions
+- implement: 4,238 mentions
+- model: 4,234 mentions
+- production: 4,127 mentions
+- models: 4,045 mentions
+- pipelines: 4,009 mentions
 
 The language emphasizes action: build, design, implement, collaborate, deploy.

@@ -1,45 +1,46 @@
 # AI Use Cases Analysis
 
-Based on 24,502 extracted use cases from 4,894 job descriptions across six monthly scrapes (Feb-Jun 2026).
+Based on 43,822 extracted use cases from 9,760 job descriptions across 10 monthly scrapes (Feb-Nov 2026).
 
-Methodology note: I collected all use cases into a single file and used AI (Claude) to analyze and categorize them. This is not a quantitative analysis like the [skills analysis](02-skills.md) (see the [analysis notebook](../job-market/analysis.ipynb) for that) - it's based on the questions I asked and the patterns Claude identified in the data. The category counts come from keyword matching, so a single use case can count toward more than one category, and the percentages below are mentions divided by the 24,502 total. It may be less precise than a strict statistical analysis, but I believe it's still representative of what's happening in the market.
+Methodology note: I collected all use cases into a single file and used AI (Claude) to analyze and categorize them. This is not a quantitative analysis like the [skills analysis](02-skills.md) (see the [analysis notebook](../job-market/analysis.ipynb) for that) - it's based on the questions I asked and the patterns Claude identified in the data. The category counts come from keyword matching, so a single use case can count toward more than one category, and the percentages below are mentions divided by the 43,822 total. It may be less precise than a strict statistical analysis, but I believe it's still representative of what's happening in the market.
 
 ## Summary
 
 The use cases reveal what companies are actually building with AI today. This is the real-world application landscape that AI Engineers work on daily.
 
-Total use cases extracted: 24,502
+Total use cases extracted: 43,822
 
-- AI-First roles: 18,167 use cases (74.1%)
-- AI-Support roles: 5,799 use cases (23.7%)
-- ML-First and unclassified roles: 536 use cases (2.2%)
+- AI-First roles: 31,537 use cases (72.0%)
+- AI-Support roles: 10,210 use cases (23.3%)
+- ML-First and unclassified roles: 2,075 use cases (4.7%)
 
 
-## Feb vs Jun: How the Market Shifted
+## Feb vs Nov: How the Market Shifted
 
-Comparing the first scrape (Feb 2026, 895 jobs, 4,525 use cases) with the latest (Jun 2026, 888 jobs, 4,292 use cases) shows what companies are shifting toward. The AI-First share rose from 69.4% to 75.9%.
+Comparing the first scrape (Feb 2026, 895 jobs) with the latest (Nov 2026, 1,709 jobs) shows what companies are shifting toward.
 
-Automation, enterprise operations, and retrieval pulled further ahead, while personalization and customer-facing Q&A declined.
+Agentic systems, retrieval, and document processing grew, while customer-facing Q&A and personalization declined.
 
 Biggest movers (change is in percentage points of jobs):
 
-| Use case | Feb | Jun | Change |
+| Use case | Feb | Nov | Change |
 |----------|-----|-----|--------|
-| Internal and Enterprise Operations | 50.6% | 64.2% | +13.6 |
-| Automating Manual Workflows | 62.2% | 72.9% | +10.6 |
-| Finding Information (RAG/Search) | 39.4% | 49.4% | +10.0 |
-| Agentic Systems | 48.5% | 55.3% | +6.8 |
-| Deploying AI to Production | 42.3% | 49.1% | +6.8 |
-| Personalizing Experiences | 18.0% | 8.6% | -9.4 |
-| Answering Customer Questions | 40.1% | 32.4% | -7.7 |
-| Creating Content at Scale | 38.9% | 36.3% | -2.6 |
+| Agentic Systems | 44.1% | 50.7% | +6.6 |
+| Finding Information (RAG/Search) | 28.3% | 31.7% | +3.4 |
+| Document Processing | 13.3% | 16.0% | +2.7 |
+| Internal Operational Efficiency | 50.7% | 51.4% | +0.6 |
+| Automating Manual Workflows | 52.7% | 52.1% | -0.6 |
+| Answering Customer Questions | 44.7% | 30.9% | -13.8 |
+| Personalizing Experiences | 14.9% | 6.3% | -8.6 |
+| Deploying AI to Production | 38.5% | 31.7% | -6.8 |
+| Data Analysis and Insights | 19.9% | 13.8% | -6.1 |
+| Creating Content at Scale | 33.5% | 27.6% | -6.0 |
 
 What this tells me:
 
-- The top three use cases all grew by double digits. Automation is now in 72.9% of jobs, and internal enterprise operations - risk, compliance, fraud, claims - is close behind at 64.2%.
-- Retrieval crossed toward half of all jobs (49.4%). Connecting LLMs to proprietary data is now standard, not niche.
-- Agentic systems became a majority use case (55.3%), matching the rise of agents in responsibilities.
-- Personalization fell the most (-9.4 points) and customer-facing Q&A declined too. The center of gravity is moving from consumer-facing features toward internal automation and enterprise operations.
+- Agentic systems became a majority use case (50.7% in November, up +6.6 points), matching the rise of agents in responsibilities.
+- Automation (52.1%) and internal enterprise operations (51.4%) remain the steady core of what companies build.
+- Customer-facing Q&A (-13.8 points) and personalization (-8.6 points) fell the most. The center of gravity continues to move from consumer-facing features toward internal automation, agentic workflows, and enterprise operations.
 
 
 ## Problems AI Solves Today
@@ -49,7 +50,7 @@ Organized by the user problem, not the technology. Ordered by frequency.
 
 ### Automating Manual Workflows
 
-5,848 mentions (23.9%); appears in 69.0% of jobs.
+9,056 mentions (20.7%); appears in 58.8% of jobs.
 
 Problem: Employees spend time on repetitive tasks that could be automated - data entry, document processing, workflow coordination, monitoring and alerting.
 
@@ -67,7 +68,7 @@ Concrete examples:
 
 ### Internal Operational Efficiency
 
-5,230 mentions (21.3%); appears in 60.6% of jobs.
+9,866 mentions (22.5%); appears in 57.5% of jobs.
 
 Problem: Enterprises have complex operations - risk management, compliance, regulatory reporting, revenue operations, fraud detection. These require specialized AI solutions.
 
@@ -85,7 +86,7 @@ Concrete examples:
 
 ### Agentic Systems
 
-3,797 mentions (15.5%); appears in 49.4% of jobs.
+7,749 mentions (17.7%); appears in 49.9% of jobs.
 
 Problem: Companies want AI that can take coordinated action across multiple steps, tools, and roles rather than answering a single prompt.
 
@@ -103,7 +104,7 @@ Concrete examples:
 
 ### Deploying AI to Production Reliably
 
-3,360 mentions (13.7%); appears in 46.1% of jobs.
+4,993 mentions (11.4%); appears in 37.5% of jobs.
 
 Problem: AI models work in notebooks but fail in production. Latency, scalability, reliability, and cost are major challenges.
 
@@ -121,7 +122,7 @@ Concrete examples:
 
 ### Making Decisions from Data
 
-3,300 mentions (13.5%); appears in 43.0% of jobs.
+4,716 mentions (10.8%); appears in 33.0% of jobs.
 
 Problem: Companies have data but cannot extract insights or make data-driven decisions quickly enough.
 
@@ -139,7 +140,7 @@ Concrete examples:
 
 ### Finding Information in Company Data
 
-3,089 mentions (12.6%); appears in 43.8% of jobs.
+3,899 mentions (8.9%); appears in 32.5% of jobs.
 
 Problem: Companies have massive amounts of documents, knowledge bases, and data. Employees cannot find what they need. Keyword search is not enough.
 
@@ -157,7 +158,7 @@ Concrete examples:
 
 ### Answering Customer Questions at Scale
 
-2,754 mentions (11.2%); appears in 36.4% of jobs.
+6,026 mentions (13.8%); appears in 41.3% of jobs.
 
 Problem: Companies have too many customer inquiries for human support teams. Customers expect instant, 24/7, personalized responses.
 
@@ -175,7 +176,7 @@ Concrete examples:
 
 ### Creating Content at Scale
 
-2,281 mentions (9.3%); appears in 33.4% of jobs.
+4,802 mentions (11.0%); appears in 34.6% of jobs.
 
 Problem: Marketing, education, and content teams need to produce large amounts of text, images, audio, and video.
 
@@ -192,7 +193,7 @@ Concrete examples:
 
 ### Ensuring AI Quality and Safety
 
-1,298 mentions (5.3%); appears in 20.0% of jobs.
+4,305 mentions (9.8%); appears in 31.4% of jobs.
 
 Problem: AI systems can hallucinate, produce unsafe content, or behave unpredictably. Companies need to ensure quality and safety.
 
@@ -209,7 +210,7 @@ Concrete examples:
 
 ### Personalizing User Experiences
 
-717 mentions (2.9%); appears in 12.0% of jobs.
+877 mentions (2.0%); appears in 8.0% of jobs.
 
 Problem: Users want relevant recommendations, not generic content. One-size-fits-all doesn't work.
 
@@ -226,7 +227,7 @@ Concrete examples:
 
 ### Helping Developers Write Code
 
-575 mentions (2.3%); appears in 9.5% of jobs.
+1,641 mentions (3.7%); appears in 11.1% of jobs.
 
 Problem: Developer productivity is limited by repetitive coding tasks, debugging, and learning new APIs.
 
@@ -243,7 +244,7 @@ Concrete examples:
 
 ### Handling Specialized Domain Knowledge
 
-250 mentions (1.0%); appears in 5.0% of jobs.
+402 mentions (0.9%); appears in 4.0% of jobs.
 
 Problem: Generic models don't understand industry-specific language, regulations, or knowledge.
 
@@ -262,7 +263,7 @@ Concrete examples:
 
 Based on the use cases, AI is being applied across virtually all industries. Counts below are use cases that mention each domain.
 
-### Finance (2,321 mentions, 9.5%)
+### Finance (3,877 mentions, 8.8%)
 
 - Fraud detection
 - Risk assessment and underwriting
@@ -270,7 +271,7 @@ Based on the use cases, AI is being applied across virtually all industries. Cou
 - Claims processing automation
 - Revenue operations and lead management
 
-### Healthcare (1,783 mentions, 7.3%)
+### Healthcare (2,380 mentions, 5.4%)
 
 - Clinical decision support for physicians
 - Medical literature search over millions of articles
@@ -278,7 +279,7 @@ Based on the use cases, AI is being applied across virtually all industries. Cou
 - Medical documentation and note generation
 - Patient engagement and follow-up care
 
-### Legal / Regulatory (1,094 mentions, 4.5%)
+### Legal / Regulatory (1,798 mentions, 4.1%)
 
 - Contract review and analysis
 - Legal document processing
@@ -286,23 +287,7 @@ Based on the use cases, AI is being applied across virtually all industries. Cou
 - Legal research assistance
 - Regulatory document intelligence
 
-### Cybersecurity (1,028 mentions, 4.2%)
-
-- Threat detection and analysis
-- Alert summarization for security defenders
-- Malware classification
-- Automated security reasoning
-- Attack prevention
-
-### Education (571 mentions, 2.3%)
-
-- Personalized learning recommendations
-- Automated grading and feedback
-- Educational content generation
-- Student engagement systems
-- Course recommendation
-
-### Manufacturing / Industrial (533 mentions, 2.2%)
+### Manufacturing / Industrial (1,490 mentions, 3.4%)
 
 - Robotics and automation
 - Supply chain optimization
@@ -310,7 +295,23 @@ Based on the use cases, AI is being applied across virtually all industries. Cou
 - Predictive maintenance
 - Process automation
 
-### Retail / E-commerce (226 mentions, 0.9%)
+### Education (1,349 mentions, 3.1%)
+
+- Personalized learning recommendations
+- Automated grading and feedback
+- Educational content generation
+- Student engagement systems
+- Course recommendation
+
+### Cybersecurity (1,317 mentions, 3.0%)
+
+- Threat detection and analysis
+- Alert summarization for security defenders
+- Malware classification
+- Automated security reasoning
+- Attack prevention
+
+### Retail / E-commerce (665 mentions, 1.5%)
 
 - Product recommendations
 - Semantic search for products
@@ -323,15 +324,15 @@ Based on the use cases, AI is being applied across virtually all industries. Cou
 
 ### 1. Automation is the Primary Use Case
 
-The most common problem AI solves is automating manual workflows - 5,848 mentions (23.9%), appearing in 69.0% of jobs. This is not glamorous; it's about reducing repetitive work, coordinating processes, and handling scale.
+The most common problem AI solves is automating manual workflows - 9,056 mentions (20.7%), appearing in 58.8% of jobs. This is not glamorous; it's about reducing repetitive work, coordinating processes, and handling scale.
 
 ### 2. Enterprise Operations Are Nearly as Large
 
-Internal operational efficiency is the second biggest category at 21.3% - risk, compliance, revenue operations, fraud, and claims. Enterprise AI is a dominant theme, not a niche.
+Internal operational efficiency is the largest category by mentions at 9,866 (22.5%), appearing in 57.5% of jobs - risk, compliance, revenue operations, fraud, and claims. Enterprise AI is a dominant theme, not a niche.
 
 ### 3. Agents Went Mainstream
 
-Agentic systems account for 15.5% of use cases and appear in 49.4% of jobs. Roughly half of all postings now describe multi-agent, tool-using systems - a clear shift from the earlier "single LLM call" pattern.
+Agentic systems account for 17.7% of use cases (7,749 mentions) and appear in 49.9% of jobs. Roughly half of all postings now describe multi-agent, tool-using systems - a clear shift from the earlier "single LLM call" pattern.
 
 ### 4. Knowledge Access is Universal
 
@@ -339,34 +340,34 @@ Every domain has the same problem: too much information, cannot find what's need
 
 ### 5. Customer Support is a Major Driver
 
-Customer-facing solutions are 11.2% of use cases because they directly impact revenue and customer satisfaction. The ROI is clear: reduce support costs while improving response times.
+Customer-facing solutions are 13.8% of use cases (6,026 mentions, 41.3% of jobs) because they directly impact revenue and customer satisfaction. The ROI is clear: reduce support costs while improving response times.
 
 ### 6. Production is Hard
 
-13.7% of use cases focus on deployment infrastructure. This reflects the real challenge of getting AI models from notebooks to production reliably.
+11.4% of use cases (4,993 mentions, 37.5% of jobs) focus on deploying AI to production reliably. This reflects the real challenge of getting AI models from notebooks to production.
 
 ### 7. Domain Specialization is Niche but High-Value
 
-Only 1.0% of use cases involve fine-tuned models for specific domains (insurance, legal, cybersecurity, fintech). Few in number, but they represent high-value applications where generic models are insufficient.
+Only 0.9% of use cases (402 mentions, 4.0% of jobs) involve fine-tuned models for specific domains (insurance, legal, cybersecurity, fintech). Few in number, but they represent high-value applications where generic models are insufficient.
 
 
 ## Most Common Words in Use Cases
 
-- data: 2,866 mentions
-- systems: 2,514 mentions
-- automation: 2,499 mentions
-- enterprise: 2,283 mentions
-- workflows: 1,957 mentions
-- ai-powered: 1,548 mentions
-- applications: 1,518 mentions
-- business: 1,393 mentions
-- agents: 1,093 mentions
-- solutions: 1,090 mentions
-- customer: 1,051 mentions
-- agentic: 1,042 mentions
-- platform: 1,017 mentions
-- operations: 956 mentions
-- intelligent: 898 mentions
-- financial: 885 mentions
+- data: 5,555 mentions
+- enterprise: 4,576 mentions
+- workflows: 3,668 mentions
+- automation: 3,483 mentions
+- systems: 2,961 mentions
+- agents: 2,717 mentions
+- business: 2,613 mentions
+- applications: 2,574 mentions
+- platform: 2,495 mentions
+- agentic: 2,137 mentions
+- production: 1,970 mentions
+- customer: 1,780 mentions
+- internal: 1,729 mentions
+- solutions: 1,676 mentions
+- agent: 1,557 mentions
+- model: 1,541 mentions
 
 The language emphasizes practical value: systems, automation, workflows, business outcomes - not just technology.
